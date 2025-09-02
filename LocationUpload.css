@@ -1,0 +1,28 @@
+.outer_card {
+text-align: center;
+  /* height: 100vh; */
+  background-color: #faf8eb;
+  background-image: url(../assets/paul-hermann-jeiqzOgwwKU-unsplash.jpg);
+    background-position: 50%;
+    background-size: cover;
+    padding: 2rem;
+    /* z-index: -1; */
+    background-repeat: no-repeat;
+}
+.input_container {
+  background-color: white;
+  border-radius: 10px;
+
+  width: 800px;
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+#location-photo-text:hover {
+  background-color: white;
+  color: #fb6c45;
+}
+
+#add-location-text {
+  text-align: center;
+  padding: 1rem;
+}
